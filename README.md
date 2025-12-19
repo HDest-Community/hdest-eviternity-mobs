@@ -12,5 +12,6 @@ This mod intends to adapt some of Eviternity's monsters for Hideous Destructor. 
   - Astral Cacodemon: Amuscaria, Vader
   - Former Captain: id Software, `EDITS UNKNOWN`
     - Mengo: for palette & translation fixes for translated dropped armour pickup
+  - Former Corporal: id Software, Seongbae "antares031" Park
   - Nightmare Cacodemon: Amuscaria, Vader, Tristan Clark, Ola "Ukiro" Björling & Seongbae "antares031" Park
   - Nightmare Demon: Amuscaria, Tristan Clark
