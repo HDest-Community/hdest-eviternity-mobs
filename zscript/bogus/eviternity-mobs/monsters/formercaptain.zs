@@ -201,6 +201,7 @@ class Bogus_FormerCaptain : VulcanetteZombie {
 			#### KL 5;
 			#### M 5;
 		dead:
+		death.spawndead:
 			#### M 3;
 			#### N 5 canraise {
 				if (abs(vel.z) > 1) setstatelabel("dead");
@@ -233,4 +234,12 @@ class Bogus_FormerCaptain : VulcanetteZombie {
 			#### POH 5;
 			#### A 0 A_Jump(256,"pain");
 	}
+}
+
+class DeadFormerCaptain : Bogus_FormerCaptain {
+    override void postBeginPlay() {
+        super.postBeginPlay();
+
+        A_Die("spawndead");
+    }
 }
