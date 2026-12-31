@@ -23,7 +23,7 @@ class Bogus_FormerCaptain : VulcanetteZombie {
 		super.postbeginplay();
 		
 		// Prevent Vulcanette Black/Red Color Scheme
-		A_SetTranslation("");
+		A_SetTranslation('FormerCaptain');
 	}
 
 	// Carbon copy of VulcanetteZombie, except uses FCAP sprites instead of CPOS
@@ -217,10 +217,8 @@ class Bogus_FormerCaptain : VulcanetteZombie {
 			#### Q 0 A_GibSplatter();
 			#### RS 5 A_GibSplatter();
 		gibbed:
-			#### S 3;
-			#### T 5 canraise {
-				if (abs(vel.z) > 1) setstatelabel("dead");
-			}
+			#### T 3;
+			#### U 5 canraise A_JumpIf(abs(vel.z) > 1, "gibbed");
 			wait;
 		raise:
 			#### N 2 A_SpawnItemEx("MegaBloodSplatter",0,0,4,0,0,3,0,SXF_NOCHECKPOSITION);
