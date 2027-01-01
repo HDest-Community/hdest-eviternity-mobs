@@ -7,4 +7,9 @@ This mod intends to adapt some of Eviternity's monsters for Hideous Destructor. 
 ### Credits
 
 - Some code taken from Hideous Destructor
-- Sprites are taken from Eviternity, you can find more detailed credits on this [doomworld post](https://www.doomworld.com/forum/topic/103425-final-release-eviternity/)
+- Sprites are taken from [Eviternity](https://www.doomworld.com/forum/topic/103425-final-release-eviternity/) & [Eviternity II](https://www.doomworld.com/forum/topic/142015-final-eviternity-ii-now-on-idgames/)
+  - Annihilator: Amuscaria, Vader, Xaser
+  - Astral Cacodemon: Amuscaria, Vader
+  - Former Captain: id Software, `EDITS UNKNOWN`
+    - Mengo: for palette & translation fixes for translated dropped armour pickup
+  - Nightmare Demon: Amuscaria, Tristan Clark
