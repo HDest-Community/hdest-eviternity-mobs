@@ -1,8 +1,8 @@
-astral/sight dsacacsi
-astral/pain dsacacpn
-astral/death dsacacdt
-astral/active dsflamst
-astral/melee dsclaw
+astralCaco/sight dsacacsi
+astralCaco/pain dsacacpn
+astralCaco/death dsacacdt
+astralCaco/active dsflamst
+astralCaco/melee dsclaw
 
 astralorb/charge dsplsidl
 astralorb/kaboom dsrxplod
@@ -17,3 +17,19 @@ nightmaredemon/melee dsndatk
 nightmaredemon/active dsndact
 nightmaredemon/pain dsndpain
 nightmaredemon/death dsnddth
+
+$alias formercaptain/sight chainguy/sight
+$alias formercaptain/pain chainguy/pain
+$alias formercaptain/death chainguy/death
+$alias formercaptain/active chainguy/active
+
+$alias formercorporal/sight grunt/sight
+$alias formercorporal/pain grunt/pain
+$alias formercorporal/death grunt/death
+$alias formercorporal/active grunt/active
+
+$alias nightmareCaco/sight astralCaco/sight
+$alias nightmareCaco/pain astralCaco/pain
+$alias nightmareCaco/death astralCaco/death
+$alias nightmareCaco/active astralCaco/active
+$alias nightmareCaco/melee astralCaco/melee
