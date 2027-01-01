@@ -83,7 +83,7 @@ class Bogus_NightmareCacodemon : Bogus_AstralCacodemon {
 	}
 
 	void A_BlurChase() {
-		speed = getDefaultByType(getClass()).speed;
+		speed = default.speed;
 
 		A_HDChase();
 		A_SpawnItemEx(
@@ -103,7 +103,7 @@ class Bogus_NightmareCacodemon : Bogus_AstralCacodemon {
 		}
 
 		bSHOOTABLE = alpha || random(0, 15);
-		speed = (bSHOOTABLE && alpha) ? 5 : getDefaultByType(getClass()).speed;
+		speed = (bSHOOTABLE && alpha) ? 5 : default.speed;
 
 		A_Chase("melee", flags: CHF_NIGHTMAREFAST);
 
